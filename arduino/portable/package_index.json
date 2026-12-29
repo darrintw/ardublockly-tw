@@ -12829,6 +12829,234 @@
           ]
         },
         {
+          "libraryDependencies": [
+            {
+              "name": "Arduino_RouterBridge",
+              "version": "0.4.4"
+            },
+            {
+              "name": "Arduino_RPClite",
+              "version": "0.3.1"
+            },
+            {
+              "name": "MsgPack",
+              "version": "0.4.2"
+            },
+            {
+              "name": "DebugLog",
+              "version": "0.8.4"
+            },
+            {
+              "name": "ArxTypeTraits",
+              "version": "0.3.2"
+            },
+            {
+              "name": "ArxContainer",
+              "version": "0.7.0"
+            }
+          ],
+          "name": "Arduino Q Boards",
+          "architecture": "zephyr",
+          "version": "1.1.0",
+          "category": "Arduino",
+          "url": "https://downloads.arduino.cc/cores/zephyr/ArduinoCore-zephyr_unoq-f07865dd.tar.bz2",
+          "archiveFileName": "ArduinoCore-zephyr_unoq-f07865dd.tar.bz2",
+          "checksum": "SHA-256:534394d5b4b387dc09f400e63fc1bf62881e93923a0c70159111449acdc63ee1",
+          "size": "10698143",
+          "help": {
+            "online": "https://www.arduino.cc/en/Reference/HomePage"
+          },
+          "boards": [
+            {
+              "name": "Arduino UNO Q"
+            },
+            {
+              "name": "Arduino Ventuno Q"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "adb",
+              "version": "32.0.0"
+            },
+            {
+              "packager": "zephyr",
+              "name": "arm-zephyr-eabi",
+              "version": "1.0.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "bin2uf2",
+              "version": "0.1.0"
+            },
+            {
+              "packager": "arduino",
+              "name": "bossac",
+              "version": "1.9.1-arduino2"
+            },
+            {
+              "packager": "arduino",
+              "name": "dfu-util",
+              "version": "0.11.0-arduino5"
+            },
+            {
+              "packager": "arduino",
+              "name": "gen-rodata-ld",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "SiliconLabs",
+              "name": "openocd",
+              "version": "0.12.0-arduino1-static"
+            },
+            {
+              "packager": "arduino",
+              "name": "remoteocd",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "rp2040tools",
+              "version": "1.1.0-rc1"
+            },
+            {
+              "packager": "arduino",
+              "name": "scripting-tools",
+              "version": "0.0.7"
+            },
+            {
+              "packager": "arduino",
+              "name": "sync-zephyr-artifacts",
+              "version": "0.2.4"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-check-size",
+              "version": "0.1.0"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-sketch-tool",
+              "version": "0.4.2"
+            }
+          ]
+        },
+        {
+          "libraryDependencies": [
+            {
+              "name": "Arduino_RouterBridge",
+              "version": "0.4.3"
+            },
+            {
+              "name": "Arduino_RPClite",
+              "version": "0.3.0"
+            },
+            {
+              "name": "MsgPack",
+              "version": "0.4.2"
+            },
+            {
+              "name": "DebugLog",
+              "version": "0.8.4"
+            },
+            {
+              "name": "ArxTypeTraits",
+              "version": "0.3.2"
+            },
+            {
+              "name": "ArxContainer",
+              "version": "0.7.0"
+            }
+          ],
+          "name": "Arduino Q Boards",
+          "architecture": "zephyr",
+          "version": "1.0.0",
+          "category": "Arduino",
+          "url": "https://downloads.arduino.cc/cores/zephyr/ArduinoCore-zephyr_unoq-79b3f1af.tar.bz2",
+          "archiveFileName": "ArduinoCore-zephyr_unoq-79b3f1af.tar.bz2",
+          "checksum": "SHA-256:d4510d5772f12d4b11df7d1b41d24f71eb3629fbd3037b127fee5ac41d673a3d",
+          "size": "13982026",
+          "help": {
+            "online": "https://www.arduino.cc/en/Reference/HomePage"
+          },
+          "boards": [
+            {
+              "name": "Arduino UNO Q"
+            },
+            {
+              "name": "Arduino Ventuno Q"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "adb",
+              "version": "32.0.0"
+            },
+            {
+              "packager": "zephyr",
+              "name": "arm-zephyr-eabi",
+              "version": "1.0.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "bin2uf2",
+              "version": "0.1.0"
+            },
+            {
+              "packager": "arduino",
+              "name": "bossac",
+              "version": "1.9.1-arduino2"
+            },
+            {
+              "packager": "arduino",
+              "name": "dfu-util",
+              "version": "0.11.0-arduino5"
+            },
+            {
+              "packager": "arduino",
+              "name": "gen-rodata-ld",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "SiliconLabs",
+              "name": "openocd",
+              "version": "0.12.0-arduino1-static"
+            },
+            {
+              "packager": "arduino",
+              "name": "remoteocd",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "rp2040tools",
+              "version": "1.1.0-rc1"
+            },
+            {
+              "packager": "arduino",
+              "name": "scripting-tools",
+              "version": "0.0.7"
+            },
+            {
+              "packager": "arduino",
+              "name": "sync-zephyr-artifacts",
+              "version": "0.2.2"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-check-size",
+              "version": "0.1.0"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-sketch-tool",
+              "version": "0.4.1"
+            }
+          ]
+        },
+        {
           "name": "Arduino Renesas Portenta Boards",
           "architecture": "renesas_portenta",
           "version": "1.6.0",
@@ -17943,6 +18171,226 @@
           "libraryDependencies": [],
           "name": "Arduino Zephyr Boards",
           "architecture": "zephyr_main",
+          "version": "1.1.0",
+          "category": "Arduino",
+          "url": "https://downloads.arduino.cc/cores/zephyr/ArduinoCore-zephyr_main-f07865dd.tar.bz2",
+          "archiveFileName": "ArduinoCore-zephyr_main-f07865dd.tar.bz2",
+          "checksum": "SHA-256:adb4530f0bad0d5678a752f34c053c44b13cf315c925380ad169cdc4df9b1c42",
+          "size": "69723528",
+          "help": {
+            "online": "https://www.arduino.cc/en/Reference/HomePage"
+          },
+          "boards": [
+            {
+              "name": "Arduino Giga R1"
+            },
+            {
+              "name": "Arduino Nano 33 BLE"
+            },
+            {
+              "name": "Arduino Nano Matter"
+            },
+            {
+              "name": "Arduino Nano RP2040 Connect"
+            },
+            {
+              "name": "Arduino Nicla Sense ME"
+            },
+            {
+              "name": "Arduino Nicla Vision"
+            },
+            {
+              "name": "Arduino Opta"
+            },
+            {
+              "name": "Arduino Portenta C33"
+            },
+            {
+              "name": "Arduino Portenta H7"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "adb",
+              "version": "32.0.0"
+            },
+            {
+              "packager": "zephyr",
+              "name": "arm-zephyr-eabi",
+              "version": "1.0.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "bin2uf2",
+              "version": "0.1.0"
+            },
+            {
+              "packager": "arduino",
+              "name": "bossac",
+              "version": "1.9.1-arduino2"
+            },
+            {
+              "packager": "arduino",
+              "name": "dfu-util",
+              "version": "0.11.0-arduino5"
+            },
+            {
+              "packager": "arduino",
+              "name": "gen-rodata-ld",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "SiliconLabs",
+              "name": "openocd",
+              "version": "0.12.0-arduino1-static"
+            },
+            {
+              "packager": "arduino",
+              "name": "remoteocd",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "rp2040tools",
+              "version": "1.1.0-rc1"
+            },
+            {
+              "packager": "arduino",
+              "name": "scripting-tools",
+              "version": "0.0.7"
+            },
+            {
+              "packager": "arduino",
+              "name": "sync-zephyr-artifacts",
+              "version": "0.2.4"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-check-size",
+              "version": "0.1.0"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-sketch-tool",
+              "version": "0.4.2"
+            }
+          ]
+        },
+        {
+          "libraryDependencies": [],
+          "name": "Arduino Zephyr Boards",
+          "architecture": "zephyr_main",
+          "version": "1.0.0",
+          "category": "Arduino",
+          "url": "https://downloads.arduino.cc/cores/zephyr/ArduinoCore-zephyr_main-79b3f1af.tar.bz2",
+          "archiveFileName": "ArduinoCore-zephyr_main-79b3f1af.tar.bz2",
+          "checksum": "SHA-256:be78bfcc912caf43f0d652f64f378f7bdc39a31bf5e69c055cfa35ddad475a10",
+          "size": "89809671",
+          "help": {
+            "online": "https://www.arduino.cc/en/Reference/HomePage"
+          },
+          "boards": [
+            {
+              "name": "Arduino Giga R1"
+            },
+            {
+              "name": "Arduino Nano 33 BLE"
+            },
+            {
+              "name": "Arduino Nano Matter"
+            },
+            {
+              "name": "Arduino Nano RP2040 Connect"
+            },
+            {
+              "name": "Arduino Nicla Sense ME"
+            },
+            {
+              "name": "Arduino Nicla Vision"
+            },
+            {
+              "name": "Arduino Opta"
+            },
+            {
+              "name": "Arduino Portenta C33"
+            },
+            {
+              "name": "Arduino Portenta H7"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "adb",
+              "version": "32.0.0"
+            },
+            {
+              "packager": "zephyr",
+              "name": "arm-zephyr-eabi",
+              "version": "1.0.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "bin2uf2",
+              "version": "0.1.0"
+            },
+            {
+              "packager": "arduino",
+              "name": "bossac",
+              "version": "1.9.1-arduino2"
+            },
+            {
+              "packager": "arduino",
+              "name": "dfu-util",
+              "version": "0.11.0-arduino5"
+            },
+            {
+              "packager": "arduino",
+              "name": "gen-rodata-ld",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "SiliconLabs",
+              "name": "openocd",
+              "version": "0.12.0-arduino1-static"
+            },
+            {
+              "packager": "arduino",
+              "name": "remoteocd",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "rp2040tools",
+              "version": "1.1.0-rc1"
+            },
+            {
+              "packager": "arduino",
+              "name": "scripting-tools",
+              "version": "0.0.7"
+            },
+            {
+              "packager": "arduino",
+              "name": "sync-zephyr-artifacts",
+              "version": "0.2.2"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-check-size",
+              "version": "0.1.0"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-sketch-tool",
+              "version": "0.4.1"
+            }
+          ]
+        },
+        {
+          "libraryDependencies": [],
+          "name": "Arduino Zephyr Boards",
+          "architecture": "zephyr_main",
           "version": "0.90.0",
           "category": "Arduino",
           "url": "https://downloads.arduino.cc/cores/zephyr/ArduinoCore-zephyr_main-ad874167.tar.bz2",
@@ -18711,6 +19159,190 @@
               "packager": "arduino",
               "name": "zephyr-sketch-tool",
               "version": "0.1.0"
+            }
+          ]
+        },
+        {
+          "libraryDependencies": [],
+          "name": "Zephyr Community Boards",
+          "architecture": "zephyr_contrib",
+          "version": "1.1.0",
+          "category": "Contributed",
+          "url": "https://downloads.arduino.cc/cores/zephyr/ArduinoCore-zephyr_contrib-f07865dd.tar.bz2",
+          "archiveFileName": "ArduinoCore-zephyr_contrib-f07865dd.tar.bz2",
+          "checksum": "SHA-256:6e1131cebb812a77eeb007688bee634be76243bbf45837b46f74aee529d6141c",
+          "size": "22919097",
+          "help": {
+            "online": "https://www.arduino.cc/en/Reference/HomePage"
+          },
+          "boards": [
+            {
+              "name": "NXP FRDM MCXN947"
+            },
+            {
+              "name": "NXP FRDM RW612"
+            },
+            {
+              "name": "Renesas RA8D1 EK"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "adb",
+              "version": "32.0.0"
+            },
+            {
+              "packager": "zephyr",
+              "name": "arm-zephyr-eabi",
+              "version": "1.0.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "bin2uf2",
+              "version": "0.1.0"
+            },
+            {
+              "packager": "arduino",
+              "name": "bossac",
+              "version": "1.9.1-arduino2"
+            },
+            {
+              "packager": "arduino",
+              "name": "dfu-util",
+              "version": "0.11.0-arduino5"
+            },
+            {
+              "packager": "arduino",
+              "name": "gen-rodata-ld",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "SiliconLabs",
+              "name": "openocd",
+              "version": "0.12.0-arduino1-static"
+            },
+            {
+              "packager": "arduino",
+              "name": "remoteocd",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "rp2040tools",
+              "version": "1.1.0-rc1"
+            },
+            {
+              "packager": "arduino",
+              "name": "scripting-tools",
+              "version": "0.0.7"
+            },
+            {
+              "packager": "arduino",
+              "name": "sync-zephyr-artifacts",
+              "version": "0.2.4"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-check-size",
+              "version": "0.1.0"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-sketch-tool",
+              "version": "0.4.2"
+            }
+          ]
+        },
+        {
+          "libraryDependencies": [],
+          "name": "Zephyr Community Boards",
+          "architecture": "zephyr_contrib",
+          "version": "1.0.0",
+          "category": "Contributed",
+          "url": "https://downloads.arduino.cc/cores/zephyr/ArduinoCore-zephyr_contrib-79b3f1af.tar.bz2",
+          "archiveFileName": "ArduinoCore-zephyr_contrib-79b3f1af.tar.bz2",
+          "checksum": "SHA-256:7463529fa83bfe16f80a2db96aec887359986eb66c82bcdb44e9931282789bb7",
+          "size": "26018578",
+          "help": {
+            "online": "https://www.arduino.cc/en/Reference/HomePage"
+          },
+          "boards": [
+            {
+              "name": "NXP FRDM MCXN947"
+            },
+            {
+              "name": "NXP FRDM RW612"
+            },
+            {
+              "name": "Renesas RA8D1 EK"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "adb",
+              "version": "32.0.0"
+            },
+            {
+              "packager": "zephyr",
+              "name": "arm-zephyr-eabi",
+              "version": "1.0.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "bin2uf2",
+              "version": "0.1.0"
+            },
+            {
+              "packager": "arduino",
+              "name": "bossac",
+              "version": "1.9.1-arduino2"
+            },
+            {
+              "packager": "arduino",
+              "name": "dfu-util",
+              "version": "0.11.0-arduino5"
+            },
+            {
+              "packager": "arduino",
+              "name": "gen-rodata-ld",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "SiliconLabs",
+              "name": "openocd",
+              "version": "0.12.0-arduino1-static"
+            },
+            {
+              "packager": "arduino",
+              "name": "remoteocd",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "rp2040tools",
+              "version": "1.1.0-rc1"
+            },
+            {
+              "packager": "arduino",
+              "name": "scripting-tools",
+              "version": "0.0.7"
+            },
+            {
+              "packager": "arduino",
+              "name": "sync-zephyr-artifacts",
+              "version": "0.2.2"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-check-size",
+              "version": "0.1.0"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-sketch-tool",
+              "version": "0.4.1"
             }
           ]
         },
@@ -21141,7 +21773,7 @@
               "size": "3583929"
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/tools/arduinoOTA/arduinoOTA_1.4.1_Linux_ARM64.tar.gz",
               "archiveFileName": "arduinoOTA_1.4.1_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:01081746bc8ec0ae879c89b518301937b2040abfb13c0e3f43e182de47edbbf7",
@@ -22499,6 +23131,137 @@
         },
         {
           "name": "bossac",
+          "version": "1.9.1-arduino7",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/bossac/bossac-1.9.1-arduino7-linux_arm64.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino7-linux_arm64.tar.gz",
+              "checksum": "SHA-256:485726288c5aa2acea1074b27d0f7dd2f9386dc9d8dd71241b30904062e1f2a4",
+              "size": "365791"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://downloads.arduino.cc/tools/bossac/bossac-1.9.1-arduino7-linux_arm.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino7-linux_arm.tar.gz",
+              "checksum": "SHA-256:6831d830af16ae93f46e3304470a41884ceeec68db0cbe67e9e1ac57edba1cb3",
+              "size": "292057"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/bossac/bossac-1.9.1-arduino7-darwin_arm64.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino7-darwin_arm64.tar.gz",
+              "checksum": "SHA-256:c3f7261a75bf759b6bcc5ae73a8b79eb9d1ebd546a05a41b6537f6b18d770781",
+              "size": "38195"
+            },
+            {
+              "host": "arm64-mingw32",
+              "url": "https://downloads.arduino.cc/tools/bossac/bossac-1.9.1-arduino7-windows_arm64.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino7-windows_arm64.tar.gz",
+              "checksum": "SHA-256:ee97cd94ddfda1558c249b7ba7385ff87c488107fd6ced6d2c34fc3d174060b7",
+              "size": "135356"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/tools/bossac/bossac-1.9.1-arduino7-windows_386.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino7-windows_386.tar.gz",
+              "checksum": "SHA-256:0c95ad0096719b6f2f765b4600fc969c3a4324f3c78fd107857669d49edaffd9",
+              "size": "181251"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/bossac/bossac-1.9.1-arduino7-linux_386.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino7-linux_386.tar.gz",
+              "checksum": "SHA-256:2808ae991e916665f4a975001ffc353ecc19d6dbb8d80ab0eaa1d4d70788fbaa",
+              "size": "419074"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/bossac/bossac-1.9.1-arduino7-darwin_amd64.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino7-darwin_amd64.tar.gz",
+              "checksum": "SHA-256:24907025cf4f2bb0ad17342f35339334f8cf83d05d3d21762797bc7485cadca5",
+              "size": "41065"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://downloads.arduino.cc/tools/bossac/bossac-1.9.1-arduino7-windows_amd64.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino7-windows_amd64.tar.gz",
+              "checksum": "SHA-256:5ea8efbe9126f45279547763af6c84f373e78aa26c116c7fccb9d203291bc3ba",
+              "size": "158686"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/bossac/bossac-1.9.1-arduino7-linux_amd64.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino7-linux_amd64.tar.gz",
+              "checksum": "SHA-256:1de9ca047dfdd85e73ffbbf4aff9eef0bdeb7295bb56794862fa7f6e1be69e72",
+              "size": "427618"
+            }
+          ]
+        },
+        {
+          "name": "bossac",
+          "version": "1.9.1-arduino6",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/bossac-1.9.1-arduino6-linuxaarch64.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino6-linuxaarch64.tar.gz",
+              "checksum": "SHA-256:4545c438e1446105f7a9591c02bcbd3eaeb9f72496b6717d641fb2b5a3a17393",
+              "size": "98972"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://downloads.arduino.cc/tools/bossac-1.9.1-arduino6-linuxarm.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino6-linuxarm.tar.gz",
+              "checksum": "SHA-256:9f25a31d5968d9036d3b63240dd25b348e4528fc6da7969395a9364b0bd77c1b",
+              "size": "76664"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/bossac-1.9.1-arduino6-osxarm64.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino6-osxarm64.tar.gz",
+              "checksum": "SHA-256:31f9dbd4e8bc6db1f4d4ee3c9d884aab9e7784decdbce5bc157832ca4391d9db",
+              "size": "38170"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/tools/bossac-1.9.1-arduino6-windows.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino6-windows.tar.gz",
+              "checksum": "SHA-256:f28984e72ceb26abd59b7af9e98a3a0f4179f8adcc2f1a0705ba90c2b0c97966",
+              "size": "95746"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/bossac-1.9.1-arduino6-linux32.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino6-linux32.tar.gz",
+              "checksum": "SHA-256:cb1e693d555dd6f6464ecbcb7f5547d45fbfc99841efcf98926a738f51833347",
+              "size": "93643"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/bossac-1.9.1-arduino6-osx.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino6-osx.tar.gz",
+              "checksum": "SHA-256:64c6fd27a4d8c2f36cdc8280a4a8845cc10b4c8e85ce929f01993c0084533614",
+              "size": "37334"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://downloads.arduino.cc/tools/bossac-1.9.1-arduino6-windows64.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino6-windows64.tar.gz",
+              "checksum": "SHA-256:57c9c58e1e6d16f6e66ce7399d6c454e428017c78383ece17c6d948c689fa0d0",
+              "size": "102078"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/bossac-1.9.1-arduino6-linux64.tar.gz",
+              "archiveFileName": "bossac-1.9.1-arduino6-linux64.tar.gz",
+              "checksum": "SHA-256:b0e5a2b19d3db64d99eb5558e72a8807eea0714edfd2d69e156384026867da24",
+              "size": "87553"
+            }
+          ]
+        },
+        {
+          "name": "bossac",
           "version": "1.9.1-arduino5",
           "systems": [
             {
@@ -23129,6 +23892,75 @@
         },
         {
           "name": "dfu-util",
+          "version": "0.11.0-arduino6",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/dfu-util/dfu-util-0.11-arduino6-linux_arm64.tar.gz",
+              "archiveFileName": "dfu-util-0.11-arduino6-linux_arm64.tar.gz",
+              "checksum": "SHA-256:e88ce1fa7b75405552df82688777fb32e17fd1d74c1bc7a9563596f1c6e830e0",
+              "size": "953469"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://downloads.arduino.cc/tools/dfu-util/dfu-util-0.11-arduino6-linux_arm.tar.gz",
+              "archiveFileName": "dfu-util-0.11-arduino6-linux_arm.tar.gz",
+              "checksum": "SHA-256:9eb78d56bff7ee1e8e9d5dd9f7c0c171f8d14b7f1d8d9ad9a3423a5234db1c98",
+              "size": "760193"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/dfu-util/dfu-util-0.11-arduino6-darwin_arm64.tar.gz",
+              "archiveFileName": "dfu-util-0.11-arduino6-darwin_arm64.tar.gz",
+              "checksum": "SHA-256:25ff88faf26779bae11101d04d1b2449822f27a6c1523f5197f0a295c75ab9f7",
+              "size": "82603"
+            },
+            {
+              "host": "arm64-mingw32",
+              "url": "https://downloads.arduino.cc/tools/dfu-util/dfu-util-0.11-arduino6-windows_arm64.tar.gz",
+              "archiveFileName": "dfu-util-0.11-arduino6-windows_arm64.tar.gz",
+              "checksum": "SHA-256:c4f3566f739d1ac52dc622d8ff7211872dda3fcbbcd3dc5d30cbac73aa5aecb8",
+              "size": "162375"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/tools/dfu-util/dfu-util-0.11-arduino6-windows_386.tar.gz",
+              "archiveFileName": "dfu-util-0.11-arduino6-windows_386.tar.gz",
+              "checksum": "SHA-256:a83bfc788db118a0bae19f96ceb118b7a8c3f4d8f74e475f3ebee51d6ec6f69a",
+              "size": "170824"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/dfu-util/dfu-util-0.11-arduino6-linux_386.tar.gz",
+              "archiveFileName": "dfu-util-0.11-arduino6-linux_386.tar.gz",
+              "checksum": "SHA-256:3a318850766d825c03167ff2934877dfb2a2b60e2dc8394a51b6025b8ece4648",
+              "size": "1120734"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/dfu-util/dfu-util-0.11-arduino6-darwin_amd64.tar.gz",
+              "archiveFileName": "dfu-util-0.11-arduino6-darwin_amd64.tar.gz",
+              "checksum": "SHA-256:e8d51a8ec8d3709534b6a8cceb7187a1bad3904e80048a013c2ec926843ea774",
+              "size": "89341"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://downloads.arduino.cc/tools/dfu-util/dfu-util-0.11-arduino6-windows_amd64.tar.gz",
+              "archiveFileName": "dfu-util-0.11-arduino6-windows_amd64.tar.gz",
+              "checksum": "SHA-256:d8f449c90520b015503b1116b4482e7cde3a22f1f329685298b29d00f506d2a0",
+              "size": "173130"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/dfu-util/dfu-util-0.11-arduino6-linux_amd64.tar.gz",
+              "archiveFileName": "dfu-util-0.11-arduino6-linux_amd64.tar.gz",
+              "checksum": "SHA-256:4fcf15936c76ecad2d32cd451ebc932274a714076053736a58cf3cb6a335e268",
+              "size": "1169255"
+            }
+          ]
+        },
+        {
+          "name": "dfu-util",
           "version": "0.11.0-arduino5",
           "systems": [
             {
@@ -23461,7 +24293,7 @@
               "size": 2802102
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/tools/espflash_2.0.0_Linux_ARM64.tar.gz",
               "archiveFileName": "espflash_2.0.0_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:19532401fffd22e9b67de09c92a1eddd65aa2b47b369292aae844665198dd852",
@@ -23509,7 +24341,7 @@
               "size": 9659362
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/tools/esptool_4.6.2_Linux_ARM64.tar.gz",
               "archiveFileName": "esptool_4.6.2_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:33e1f2edb04def19e17f8ffa1cd37f9638ecccae8c05f95e54667e44496bd28d",
@@ -25663,7 +26495,7 @@
               "size": 1644719
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/scripting-tools/scripting-tools_v0.0.7_Linux_ARM64.tar.gz",
               "archiveFileName": "scripting-tools_v0.0.7_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:ba0ec1d1fabdd6cd443762c153ed0be9ea9ae31270c7638353f1f1f501e08294",
@@ -25710,6 +26542,88 @@
               "archiveFileName": "scripting-tools_v0.0.7_Linux_64bit.tar.gz",
               "checksum": "SHA-256:f83bb3c6850778a250827b4e5ea29576d06e574e5840adf94651a97ba7338180",
               "size": 1774065
+            }
+          ]
+        },
+        {
+          "name": "sync-zephyr-artifacts",
+          "version": "0.2.4",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.4-aarch64-linux-gnu.tar.gz",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.4-aarch64-linux-gnu.tar.gz",
+              "checksum": "SHA-256:ff2bfbdec02b316aa64f719458934b80ceb66a613a6faed8e52f42ee3b58583c",
+              "size": "5143927"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.4-arm64-apple-darwin.tar.gz",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.4-arm64-apple-darwin.tar.gz",
+              "checksum": "SHA-256:fdcb5321a7b30356748c729110d79126dadf90d332fa57b2f5f4be3e1e7f59ee",
+              "size": "5300814"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.4-i686-mingw32.zip",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.4-i686-mingw32.zip",
+              "checksum": "SHA-256:bf673c6b439fa517e962ba06a51c134f1990721d5f505c157ca44206e4c828da",
+              "size": "5578094"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.4-x86_64-apple-darwin.tar.gz",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.4-x86_64-apple-darwin.tar.gz",
+              "checksum": "SHA-256:6953957b5cc5543a2bcd788fd6c719f236c2931393b7531dd6b2b3fdb6fb1c64",
+              "size": "5672868"
+            },
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.4-x86_64-linux-gnu.tar.gz",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.4-x86_64-linux-gnu.tar.gz",
+              "checksum": "SHA-256:f9b4d70f465dd8a101f8c22b431fb26d7aa7bd111cecb0a81c0342e9781c30b0",
+              "size": "5669408"
+            }
+          ]
+        },
+        {
+          "name": "sync-zephyr-artifacts",
+          "version": "0.2.2",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.2-aarch64-linux-gnu.tar.gz",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.2-aarch64-linux-gnu.tar.gz",
+              "checksum": "SHA-256:456ce774fb0f5c1c3c17350f38376d58d18ea0e080b7fea8e6f9dd3f6cea560d",
+              "size": "4874232"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.2-arm64-apple-darwin.tar.gz",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.2-arm64-apple-darwin.tar.gz",
+              "checksum": "SHA-256:e697ceb75692167b436ac0e90e06f26148c0af3b098813681507d2e0d0afc01e",
+              "size": "5034902"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.2-i686-mingw32.zip",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.2-i686-mingw32.zip",
+              "checksum": "SHA-256:58742ee7344e6864586b61d3560ab193d24be9a9ad9b606a7b1dab541815d57e",
+              "size": "5239157"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.2-x86_64-apple-darwin.tar.gz",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.2-x86_64-apple-darwin.tar.gz",
+              "checksum": "SHA-256:75a3b4936b1679ccfdaabe1867a4e5dbc4fe49317694b0f0f46c601e36909346",
+              "size": "5383432"
+            },
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.2-x86_64-linux-gnu.tar.gz",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.2-x86_64-linux-gnu.tar.gz",
+              "checksum": "SHA-256:75712c4d1824c64b63ff1d2ea4208bf57293e59569ce46d1907b9bcb61cc8cda",
+              "size": "5370031"
             }
           ]
         },
@@ -26001,6 +26915,88 @@
         },
         {
           "name": "zephyr-sketch-tool",
+          "version": "0.4.2",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/zephyr-sketch-tool-0.4.2-aarch64-linux-gnu.tar.gz",
+              "archiveFileName": "zephyr-sketch-tool-0.4.2-aarch64-linux-gnu.tar.gz",
+              "checksum": "SHA-256:28929e9e9949fb13e0aa3be782638b0bd487b5bd01495c254c04bbe2f2fc4e96",
+              "size": "1503604"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/zephyr-sketch-tool-0.4.2-arm64-apple-darwin.tar.gz",
+              "archiveFileName": "zephyr-sketch-tool-0.4.2-arm64-apple-darwin.tar.gz",
+              "checksum": "SHA-256:3252052ba3fd4e07b309747406ceb3591eadb2ecf26e6613f4d0f068ab0a1e47",
+              "size": "1563583"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/tools/zephyr-sketch-tool-0.4.2-i686-mingw32.zip",
+              "archiveFileName": "zephyr-sketch-tool-0.4.2-i686-mingw32.zip",
+              "checksum": "SHA-256:e746c08c5a5323f3cbd746b7a14ba2984e64863ad15a99b2742316fdf1edb9a1",
+              "size": "1645080"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/zephyr-sketch-tool-0.4.2-x86_64-apple-darwin.tar.gz",
+              "archiveFileName": "zephyr-sketch-tool-0.4.2-x86_64-apple-darwin.tar.gz",
+              "checksum": "SHA-256:75443cb51aec3893d7a1a00428e071eec9c5cc793d8c8136262fe5dfe3a79e1c",
+              "size": "1658367"
+            },
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/zephyr-sketch-tool-0.4.2-x86_64-linux-gnu.tar.gz",
+              "archiveFileName": "zephyr-sketch-tool-0.4.2-x86_64-linux-gnu.tar.gz",
+              "checksum": "SHA-256:93d1220cd907841b0799fe62b19c9b0a5eb2df482592b8031e38f183f9aeb181",
+              "size": "1628106"
+            }
+          ]
+        },
+        {
+          "name": "zephyr-sketch-tool",
+          "version": "0.4.1",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/zephyr-sketch-tool-0.4.1-aarch64-linux-gnu.tar.gz",
+              "archiveFileName": "zephyr-sketch-tool-0.4.1-aarch64-linux-gnu.tar.gz",
+              "checksum": "SHA-256:f5c56ef6bd4fd4e51e8cf0dff8c1b1cdc283864e6bff0396ac7f9983979a789a",
+              "size": "1501317"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/zephyr-sketch-tool-0.4.1-arm64-apple-darwin.tar.gz",
+              "archiveFileName": "zephyr-sketch-tool-0.4.1-arm64-apple-darwin.tar.gz",
+              "checksum": "SHA-256:96c53b13c4ca1e8b96ee81e507c8ab25564cbb5469e3b8aa6e0cafe040f6a695",
+              "size": "1574493"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/tools/zephyr-sketch-tool-0.4.1-i686-mingw32.zip",
+              "archiveFileName": "zephyr-sketch-tool-0.4.1-i686-mingw32.zip",
+              "checksum": "SHA-256:4defb875534e7d47cbad30621bf603434b0993a53b930cd355dfd376c3397fbb",
+              "size": "1595312"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/zephyr-sketch-tool-0.4.1-x86_64-apple-darwin.tar.gz",
+              "archiveFileName": "zephyr-sketch-tool-0.4.1-x86_64-apple-darwin.tar.gz",
+              "checksum": "SHA-256:1a7fca5fe5e26a6313a6f948f91b23eb3c2b97d4b8b5cbd4d1f23fb071a14fc4",
+              "size": "1667576"
+            },
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/zephyr-sketch-tool-0.4.1-x86_64-linux-gnu.tar.gz",
+              "archiveFileName": "zephyr-sketch-tool-0.4.1-x86_64-linux-gnu.tar.gz",
+              "checksum": "SHA-256:75093b0e7133e5b5592cc345f0bf82080cf4da91749ed8707c1d62675f0c37cc",
+              "size": "1625029"
+            }
+          ]
+        },
+        {
+          "name": "zephyr-sketch-tool",
           "version": "0.4.0",
           "systems": [
             {
@@ -26204,6 +27200,75 @@
       "tools": [
         {
           "name": "ctags",
+          "version": "5.8-arduino12",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-linux_arm64.tar.gz",
+              "archiveFileName": "ctags-5.8-arduino12-linux_arm64.tar.gz",
+              "checksum": "SHA-256:599fa938806beee03cdb15df225fb378e796801236784afe8a6cc33bae92e8cc",
+              "size": "465460"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-linux_arm.tar.gz",
+              "archiveFileName": "ctags-5.8-arduino12-linux_arm.tar.gz",
+              "checksum": "SHA-256:55cd665556d488747951af4f65d97a2870ad2452636388a2c5b628c0fe18b804",
+              "size": "376285"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-darwin_arm64.tar.gz",
+              "archiveFileName": "ctags-5.8-arduino12-darwin_arm64.tar.gz",
+              "checksum": "SHA-256:bd6c405d7aff6e9af936563869558b701dfc140385551ad88ac21d8640248145",
+              "size": "99122"
+            },
+            {
+              "host": "arm64-mingw32",
+              "url": "https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-windows_arm64.tar.gz",
+              "archiveFileName": "ctags-5.8-arduino12-windows_arm64.tar.gz",
+              "checksum": "SHA-256:e232efd97f49ed078bd05b7fd7a7edc249d8939d1f6da9600da6615584afa30a",
+              "size": "141371"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-windows_386.tar.gz",
+              "archiveFileName": "ctags-5.8-arduino12-windows_386.tar.gz",
+              "checksum": "SHA-256:5759a00d981e2eeaa60f963a9f327a1f53e9c9e02f0dd8acd508d433c4e4f126",
+              "size": "142491"
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-linux_386.tar.gz",
+              "archiveFileName": "ctags-5.8-arduino12-linux_386.tar.gz",
+              "checksum": "SHA-256:ebfecdd81b12ec730074e6a538a4f487d7c7de6644e5343eb194ff704fc85dd5",
+              "size": "554586"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-darwin_amd64.tar.gz",
+              "archiveFileName": "ctags-5.8-arduino12-darwin_amd64.tar.gz",
+              "checksum": "SHA-256:154b95523cf165d9f1e77df9b58d7b156a4f7ab22c9aecb999cdc00e570d4fb8",
+              "size": "107623"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-windows_amd64.tar.gz",
+              "archiveFileName": "ctags-5.8-arduino12-windows_amd64.tar.gz",
+              "checksum": "SHA-256:c0ea4b3d5ed57ef91762ee0b80dc2e77add2e6161db9a219c35386660e4c2934",
+              "size": "150760"
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/ctags/ctags-5.8-arduino12-linux_amd64.tar.gz",
+              "archiveFileName": "ctags-5.8-arduino12-linux_amd64.tar.gz",
+              "checksum": "SHA-256:550f018ba5ee70664913f1b24b059d0bf87e189bf9ddaf4f937235a3a2208a6e",
+              "size": "568761"
+            }
+          ]
+        },
+        {
+          "name": "ctags",
           "version": "5.8-arduino11",
           "systems": [
             {
@@ -26269,7 +27334,7 @@
               "size": 1816821
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/discovery/dfu-discovery/dfu-discovery_v0.1.2_Linux_ARM64.tar.gz",
               "archiveFileName": "dfu-discovery_v0.1.2_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:4bda54b9031d5b1fb1af70d1c38bf1b1f8cfd0eb0cd81f6c3a43253c31dea92d",
@@ -26331,7 +27396,7 @@
               "size": 3088630
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/discovery/mdns-discovery/mdns-discovery_v1.1.0_Linux_ARM64.tar.gz",
               "archiveFileName": "mdns-discovery_v1.1.0_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:19597d8d15aac922813b34064deb870c0e5efc08d7430d15c8501768890f7725",
@@ -26400,7 +27465,7 @@
               "size": 3103889
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/discovery/mdns-discovery/mdns-discovery_v1.0.12_Linux_ARM64.tar.gz",
               "archiveFileName": "mdns-discovery_v1.0.12_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:63d5a7a0969d33e681d7d7e0fc16c3ba359525b101c2aa2d7375f72f28ddd8e1",
@@ -26469,7 +27534,7 @@
               "size": 2676041
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/discovery/mdns-discovery/mdns-discovery_v1.0.10_Linux_ARM64.tar.gz",
               "archiveFileName": "mdns-discovery_v1.0.10_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:e5abbd7fec32f48be88f99a390886669c6efb91175c870dc69efd5917f3c6cc6",
@@ -26531,7 +27596,7 @@
               "size": 2370520
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/discovery/mdns-discovery/mdns-discovery_v1.0.9_Linux_ARM64.tar.gz",
               "archiveFileName": "mdns-discovery_v1.0.9_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:0435fd5013c3d2958b790d3b9989f1c685c04316dcdd997298a4c489f7a2a049",
@@ -26593,7 +27658,7 @@
               "size": 2350031
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/discovery/mdns-discovery/mdns-discovery_v1.0.8_Linux_ARM64.tar.gz",
               "archiveFileName": "mdns-discovery_v1.0.8_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:31d3e205b9a978daa9de2706d988bbec80f4a0992980a594531d62a9b712afc8",
@@ -26655,7 +27720,7 @@
               "size": 2086245
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/discovery/serial-discovery/serial-discovery_v1.5.2_Linux_ARM64.tar.gz",
               "archiveFileName": "serial-discovery_v1.5.2_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:489c81d0162e28e9c6602ecbce092e5a4669e7410d95067ed6dd1944e6a3cd34",
@@ -26724,7 +27789,7 @@
               "size": 2085081
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/discovery/serial-discovery/serial-discovery_v1.5.1_Linux_ARM64.tar.gz",
               "archiveFileName": "serial-discovery_v1.5.1_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:7c150191902467554578632b9d57df0c8a5bd58a39a9620e257932905d99d6ba",
@@ -26793,7 +27858,7 @@
               "size": 2084404
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/discovery/serial-discovery/serial-discovery_v1.5.0_Linux_ARM64.tar.gz",
               "archiveFileName": "serial-discovery_v1.5.0_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:2a19dcf718b5f9b1612cc33c8fec19822e1229bc4cba12dd4f03003d368c56e4",
@@ -26862,7 +27927,7 @@
               "size": 1963468
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/discovery/serial-discovery/serial-discovery_v1.4.3_Linux_ARM64.tar.gz",
               "archiveFileName": "serial-discovery_v1.4.3_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:a539df70b109f4e85fb065cfd1424c4417f01e364337ec61bd29edda1a042de6",
@@ -26931,7 +27996,7 @@
               "size": 1649104
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/discovery/serial-discovery/serial-discovery_v1.4.1_Linux_ARM64.tar.gz",
               "archiveFileName": "serial-discovery_v1.4.1_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:c2de8f6f482d744eeac1c48c02b351f97dacfbf92c8144cacc28b21dc1547ac3",
@@ -26993,7 +28058,7 @@
               "size": 1649820
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/discovery/serial-discovery/serial-discovery_v1.4.0_Linux_ARM64.tar.gz",
               "archiveFileName": "serial-discovery_v1.4.0_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:7d694e122e1aa0d1365b5ab3aea809bd265b23de40dd304fe88026d5955eedeb",
@@ -27055,7 +28120,7 @@
               "size": 2276641
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/monitor/serial-monitor/serial-monitor_v0.15.0_Linux_ARM64.tar.gz",
               "archiveFileName": "serial-monitor_v0.15.0_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:bb16cf208befb19cef8710f753272f9e1ddbc1bd851d57be371f6d4b77af6c5e",
@@ -27117,7 +28182,7 @@
               "size": 1993967
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/monitor/serial-monitor/serial-monitor_v0.14.1_Linux_ARM64.tar.gz",
               "archiveFileName": "serial-monitor_v0.14.1_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:e8c2627e7b99c18fb5b77e735b76ac9d4529b04f3ecaf8fcd706963117b88d4a",
@@ -27451,6 +28516,140 @@
         "online": "https://esp32.com"
       },
       "platforms": [
+        {
+          "name": "esp32",
+          "architecture": "esp32",
+          "version": "3.3.12",
+          "category": "ESP32",
+          "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32-core-3.3.12.zip",
+          "archiveFileName": "esp32-core-3.3.12.zip",
+          "checksum": "SHA-256:87401004f279a206781e368b66098a8383b7cf87cce7811a6afd0163503fa78f",
+          "size": "51102895",
+          "help": {
+            "online": ""
+          },
+          "boards": [
+            {
+              "name": "ESP32 Dev Board"
+            },
+            {
+              "name": "ESP32-C3 Dev Board"
+            },
+            {
+              "name": "ESP32-C5 Dev Board"
+            },
+            {
+              "name": "ESP32-C6 Dev Board"
+            },
+            {
+              "name": "ESP32-H2 Dev Board"
+            },
+            {
+              "name": "ESP32-P4 Dev Board"
+            },
+            {
+              "name": "ESP32-S2 Dev Board"
+            },
+            {
+              "name": "ESP32-S3 Dev Board"
+            },
+            {
+              "name": "Arduino Nano ESP32"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "dfu-util",
+              "version": "0.11.0-arduino5"
+            },
+            {
+              "packager": "esp32",
+              "name": "esp-rv32",
+              "version": "2601"
+            },
+            {
+              "packager": "esp32",
+              "name": "esp-x32",
+              "version": "2601"
+            },
+            {
+              "packager": "esp32",
+              "name": "esp32-libs",
+              "version": "3.3.12"
+            },
+            {
+              "packager": "esp32",
+              "name": "esp32c3-libs",
+              "version": "3.3.12"
+            },
+            {
+              "packager": "esp32",
+              "name": "esp32c5-libs",
+              "version": "3.3.12"
+            },
+            {
+              "packager": "esp32",
+              "name": "esp32c6-libs",
+              "version": "3.3.12"
+            },
+            {
+              "packager": "esp32",
+              "name": "esp32h2-libs",
+              "version": "3.3.12"
+            },
+            {
+              "packager": "esp32",
+              "name": "esp32p4-libs",
+              "version": "3.3.12"
+            },
+            {
+              "packager": "esp32",
+              "name": "esp32p4_es-libs",
+              "version": "3.3.12"
+            },
+            {
+              "packager": "esp32",
+              "name": "esp32s2-libs",
+              "version": "3.3.12"
+            },
+            {
+              "packager": "esp32",
+              "name": "esp32s3-libs",
+              "version": "3.3.12"
+            },
+            {
+              "packager": "esp32",
+              "name": "esptool_py",
+              "version": "5.3.1"
+            },
+            {
+              "packager": "esp32",
+              "name": "mklittlefs",
+              "version": "4.0.2-db0513a"
+            },
+            {
+              "packager": "esp32",
+              "name": "mkspiffs",
+              "version": "0.2.3"
+            },
+            {
+              "packager": "esp32",
+              "name": "openocd-esp32",
+              "version": "v0.12.0-esp32-20260424"
+            },
+            {
+              "packager": "esp32",
+              "name": "riscv32-esp-elf-gdb",
+              "version": "17.1_20260402"
+            },
+            {
+              "packager": "esp32",
+              "name": "xtensa-esp-elf-gdb",
+              "version": "17.1_20260402"
+            }
+          ]
+        },
         {
           "name": "esp32",
           "architecture": "esp32",
@@ -33606,6 +34805,68 @@
         },
         {
           "name": "esp32-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32-libs-3.3.12.zip",
+              "archiveFileName": "esp32-libs-3.3.12.zip",
+              "checksum": "SHA-256:4efd0f654c860b018e0ca2f858042ea6a78d8c2d57eef790b0d480d63bb56edc",
+              "size": 48020175
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32-libs-3.3.12.zip",
+              "archiveFileName": "esp32-libs-3.3.12.zip",
+              "checksum": "SHA-256:4efd0f654c860b018e0ca2f858042ea6a78d8c2d57eef790b0d480d63bb56edc",
+              "size": 48020175
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32-libs-3.3.12.zip",
+              "archiveFileName": "esp32-libs-3.3.12.zip",
+              "checksum": "SHA-256:4efd0f654c860b018e0ca2f858042ea6a78d8c2d57eef790b0d480d63bb56edc",
+              "size": 48020175
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32-libs-3.3.12.zip",
+              "archiveFileName": "esp32-libs-3.3.12.zip",
+              "checksum": "SHA-256:4efd0f654c860b018e0ca2f858042ea6a78d8c2d57eef790b0d480d63bb56edc",
+              "size": 48020175
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32-libs-3.3.12.zip",
+              "archiveFileName": "esp32-libs-3.3.12.zip",
+              "checksum": "SHA-256:4efd0f654c860b018e0ca2f858042ea6a78d8c2d57eef790b0d480d63bb56edc",
+              "size": 48020175
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32-libs-3.3.12.zip",
+              "archiveFileName": "esp32-libs-3.3.12.zip",
+              "checksum": "SHA-256:4efd0f654c860b018e0ca2f858042ea6a78d8c2d57eef790b0d480d63bb56edc",
+              "size": 48020175
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32-libs-3.3.12.zip",
+              "archiveFileName": "esp32-libs-3.3.12.zip",
+              "checksum": "SHA-256:4efd0f654c860b018e0ca2f858042ea6a78d8c2d57eef790b0d480d63bb56edc",
+              "size": 48020175
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32-libs-3.3.12.zip",
+              "archiveFileName": "esp32-libs-3.3.12.zip",
+              "checksum": "SHA-256:4efd0f654c860b018e0ca2f858042ea6a78d8c2d57eef790b0d480d63bb56edc",
+              "size": 48020175
+            }
+          ]
+        },
+        {
+          "name": "esp32-libs",
           "version": "3.3.11",
           "systems": [
             {
@@ -33978,6 +35239,68 @@
         },
         {
           "name": "esp32c3-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c3-libs-3.3.12.zip",
+              "archiveFileName": "esp32c3-libs-3.3.12.zip",
+              "checksum": "SHA-256:4f14e59ca2adc7b917126638287a7115a7a2c0b6aed98df6138f56c3491b3a29",
+              "size": 60831692
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c3-libs-3.3.12.zip",
+              "archiveFileName": "esp32c3-libs-3.3.12.zip",
+              "checksum": "SHA-256:4f14e59ca2adc7b917126638287a7115a7a2c0b6aed98df6138f56c3491b3a29",
+              "size": 60831692
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c3-libs-3.3.12.zip",
+              "archiveFileName": "esp32c3-libs-3.3.12.zip",
+              "checksum": "SHA-256:4f14e59ca2adc7b917126638287a7115a7a2c0b6aed98df6138f56c3491b3a29",
+              "size": 60831692
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c3-libs-3.3.12.zip",
+              "archiveFileName": "esp32c3-libs-3.3.12.zip",
+              "checksum": "SHA-256:4f14e59ca2adc7b917126638287a7115a7a2c0b6aed98df6138f56c3491b3a29",
+              "size": 60831692
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c3-libs-3.3.12.zip",
+              "archiveFileName": "esp32c3-libs-3.3.12.zip",
+              "checksum": "SHA-256:4f14e59ca2adc7b917126638287a7115a7a2c0b6aed98df6138f56c3491b3a29",
+              "size": 60831692
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c3-libs-3.3.12.zip",
+              "archiveFileName": "esp32c3-libs-3.3.12.zip",
+              "checksum": "SHA-256:4f14e59ca2adc7b917126638287a7115a7a2c0b6aed98df6138f56c3491b3a29",
+              "size": 60831692
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c3-libs-3.3.12.zip",
+              "archiveFileName": "esp32c3-libs-3.3.12.zip",
+              "checksum": "SHA-256:4f14e59ca2adc7b917126638287a7115a7a2c0b6aed98df6138f56c3491b3a29",
+              "size": 60831692
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c3-libs-3.3.12.zip",
+              "archiveFileName": "esp32c3-libs-3.3.12.zip",
+              "checksum": "SHA-256:4f14e59ca2adc7b917126638287a7115a7a2c0b6aed98df6138f56c3491b3a29",
+              "size": 60831692
+            }
+          ]
+        },
+        {
+          "name": "esp32c3-libs",
           "version": "3.3.11",
           "systems": [
             {
@@ -34350,6 +35673,68 @@
         },
         {
           "name": "esp32c5-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c5-libs-3.3.12.zip",
+              "archiveFileName": "esp32c5-libs-3.3.12.zip",
+              "checksum": "SHA-256:a5609debe863b3460fcc0eb5d7fc08e7914e5fe87a665f7e55b0ccab3fc29ded",
+              "size": 79284416
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c5-libs-3.3.12.zip",
+              "archiveFileName": "esp32c5-libs-3.3.12.zip",
+              "checksum": "SHA-256:a5609debe863b3460fcc0eb5d7fc08e7914e5fe87a665f7e55b0ccab3fc29ded",
+              "size": 79284416
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c5-libs-3.3.12.zip",
+              "archiveFileName": "esp32c5-libs-3.3.12.zip",
+              "checksum": "SHA-256:a5609debe863b3460fcc0eb5d7fc08e7914e5fe87a665f7e55b0ccab3fc29ded",
+              "size": 79284416
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c5-libs-3.3.12.zip",
+              "archiveFileName": "esp32c5-libs-3.3.12.zip",
+              "checksum": "SHA-256:a5609debe863b3460fcc0eb5d7fc08e7914e5fe87a665f7e55b0ccab3fc29ded",
+              "size": 79284416
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c5-libs-3.3.12.zip",
+              "archiveFileName": "esp32c5-libs-3.3.12.zip",
+              "checksum": "SHA-256:a5609debe863b3460fcc0eb5d7fc08e7914e5fe87a665f7e55b0ccab3fc29ded",
+              "size": 79284416
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c5-libs-3.3.12.zip",
+              "archiveFileName": "esp32c5-libs-3.3.12.zip",
+              "checksum": "SHA-256:a5609debe863b3460fcc0eb5d7fc08e7914e5fe87a665f7e55b0ccab3fc29ded",
+              "size": 79284416
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c5-libs-3.3.12.zip",
+              "archiveFileName": "esp32c5-libs-3.3.12.zip",
+              "checksum": "SHA-256:a5609debe863b3460fcc0eb5d7fc08e7914e5fe87a665f7e55b0ccab3fc29ded",
+              "size": 79284416
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c5-libs-3.3.12.zip",
+              "archiveFileName": "esp32c5-libs-3.3.12.zip",
+              "checksum": "SHA-256:a5609debe863b3460fcc0eb5d7fc08e7914e5fe87a665f7e55b0ccab3fc29ded",
+              "size": 79284416
+            }
+          ]
+        },
+        {
+          "name": "esp32c5-libs",
           "version": "3.3.11",
           "systems": [
             {
@@ -34722,6 +36107,68 @@
         },
         {
           "name": "esp32c6-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32c6-libs-3.3.12.zip",
+              "archiveFileName": "esp32c6-libs-3.3.12.zip",
+              "checksum": "SHA-256:20d5f7704dd436a41f0d1e4c68c9e1dcefb25bed12b1706d72c289dd981cffae",
+              "size": 69563845
+            }
+          ]
+        },
+        {
+          "name": "esp32c6-libs",
           "version": "3.3.11",
           "systems": [
             {
@@ -35094,6 +36541,68 @@
         },
         {
           "name": "esp32h2-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32h2-libs-3.3.12.zip",
+              "archiveFileName": "esp32h2-libs-3.3.12.zip",
+              "checksum": "SHA-256:adee69261f4038ad4dd80d45321ad0492f54c6597d9fd0759432fe559e801389",
+              "size": 65427432
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32h2-libs-3.3.12.zip",
+              "archiveFileName": "esp32h2-libs-3.3.12.zip",
+              "checksum": "SHA-256:adee69261f4038ad4dd80d45321ad0492f54c6597d9fd0759432fe559e801389",
+              "size": 65427432
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32h2-libs-3.3.12.zip",
+              "archiveFileName": "esp32h2-libs-3.3.12.zip",
+              "checksum": "SHA-256:adee69261f4038ad4dd80d45321ad0492f54c6597d9fd0759432fe559e801389",
+              "size": 65427432
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32h2-libs-3.3.12.zip",
+              "archiveFileName": "esp32h2-libs-3.3.12.zip",
+              "checksum": "SHA-256:adee69261f4038ad4dd80d45321ad0492f54c6597d9fd0759432fe559e801389",
+              "size": 65427432
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32h2-libs-3.3.12.zip",
+              "archiveFileName": "esp32h2-libs-3.3.12.zip",
+              "checksum": "SHA-256:adee69261f4038ad4dd80d45321ad0492f54c6597d9fd0759432fe559e801389",
+              "size": 65427432
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32h2-libs-3.3.12.zip",
+              "archiveFileName": "esp32h2-libs-3.3.12.zip",
+              "checksum": "SHA-256:adee69261f4038ad4dd80d45321ad0492f54c6597d9fd0759432fe559e801389",
+              "size": 65427432
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32h2-libs-3.3.12.zip",
+              "archiveFileName": "esp32h2-libs-3.3.12.zip",
+              "checksum": "SHA-256:adee69261f4038ad4dd80d45321ad0492f54c6597d9fd0759432fe559e801389",
+              "size": 65427432
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32h2-libs-3.3.12.zip",
+              "archiveFileName": "esp32h2-libs-3.3.12.zip",
+              "checksum": "SHA-256:adee69261f4038ad4dd80d45321ad0492f54c6597d9fd0759432fe559e801389",
+              "size": 65427432
+            }
+          ]
+        },
+        {
+          "name": "esp32h2-libs",
           "version": "3.3.11",
           "systems": [
             {
@@ -35466,6 +36975,68 @@
         },
         {
           "name": "esp32p4-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4-libs-3.3.12.zip",
+              "checksum": "SHA-256:b391b8ee6f57fcbdcfbe53f34b4e3f6b8d51f8f09fcd4e5d7304637d919fc309",
+              "size": 101179058
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4-libs-3.3.12.zip",
+              "checksum": "SHA-256:b391b8ee6f57fcbdcfbe53f34b4e3f6b8d51f8f09fcd4e5d7304637d919fc309",
+              "size": 101179058
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4-libs-3.3.12.zip",
+              "checksum": "SHA-256:b391b8ee6f57fcbdcfbe53f34b4e3f6b8d51f8f09fcd4e5d7304637d919fc309",
+              "size": 101179058
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4-libs-3.3.12.zip",
+              "checksum": "SHA-256:b391b8ee6f57fcbdcfbe53f34b4e3f6b8d51f8f09fcd4e5d7304637d919fc309",
+              "size": 101179058
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4-libs-3.3.12.zip",
+              "checksum": "SHA-256:b391b8ee6f57fcbdcfbe53f34b4e3f6b8d51f8f09fcd4e5d7304637d919fc309",
+              "size": 101179058
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4-libs-3.3.12.zip",
+              "checksum": "SHA-256:b391b8ee6f57fcbdcfbe53f34b4e3f6b8d51f8f09fcd4e5d7304637d919fc309",
+              "size": 101179058
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4-libs-3.3.12.zip",
+              "checksum": "SHA-256:b391b8ee6f57fcbdcfbe53f34b4e3f6b8d51f8f09fcd4e5d7304637d919fc309",
+              "size": 101179058
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4-libs-3.3.12.zip",
+              "checksum": "SHA-256:b391b8ee6f57fcbdcfbe53f34b4e3f6b8d51f8f09fcd4e5d7304637d919fc309",
+              "size": 101179058
+            }
+          ]
+        },
+        {
+          "name": "esp32p4-libs",
           "version": "3.3.11",
           "systems": [
             {
@@ -35838,6 +37409,68 @@
         },
         {
           "name": "esp32p4_es-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4_es-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.12.zip",
+              "checksum": "SHA-256:6d295c1d7c03a99b97468d2795e04ec89cca5e0783c42f0ab9c79b8accff6746",
+              "size": 100745130
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4_es-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.12.zip",
+              "checksum": "SHA-256:6d295c1d7c03a99b97468d2795e04ec89cca5e0783c42f0ab9c79b8accff6746",
+              "size": 100745130
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4_es-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.12.zip",
+              "checksum": "SHA-256:6d295c1d7c03a99b97468d2795e04ec89cca5e0783c42f0ab9c79b8accff6746",
+              "size": 100745130
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4_es-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.12.zip",
+              "checksum": "SHA-256:6d295c1d7c03a99b97468d2795e04ec89cca5e0783c42f0ab9c79b8accff6746",
+              "size": 100745130
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4_es-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.12.zip",
+              "checksum": "SHA-256:6d295c1d7c03a99b97468d2795e04ec89cca5e0783c42f0ab9c79b8accff6746",
+              "size": 100745130
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4_es-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.12.zip",
+              "checksum": "SHA-256:6d295c1d7c03a99b97468d2795e04ec89cca5e0783c42f0ab9c79b8accff6746",
+              "size": 100745130
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4_es-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.12.zip",
+              "checksum": "SHA-256:6d295c1d7c03a99b97468d2795e04ec89cca5e0783c42f0ab9c79b8accff6746",
+              "size": 100745130
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32p4_es-libs-3.3.12.zip",
+              "archiveFileName": "esp32p4_es-libs-3.3.12.zip",
+              "checksum": "SHA-256:6d295c1d7c03a99b97468d2795e04ec89cca5e0783c42f0ab9c79b8accff6746",
+              "size": 100745130
+            }
+          ]
+        },
+        {
+          "name": "esp32p4_es-libs",
           "version": "3.3.11",
           "systems": [
             {
@@ -36210,6 +37843,68 @@
         },
         {
           "name": "esp32s2-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s2-libs-3.3.12.zip",
+              "archiveFileName": "esp32s2-libs-3.3.12.zip",
+              "checksum": "SHA-256:2a0736a6c25227ed04fdd755241dfe6564da7ee275e791580b8cd3611d6f0444",
+              "size": 45952096
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s2-libs-3.3.12.zip",
+              "archiveFileName": "esp32s2-libs-3.3.12.zip",
+              "checksum": "SHA-256:2a0736a6c25227ed04fdd755241dfe6564da7ee275e791580b8cd3611d6f0444",
+              "size": 45952096
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s2-libs-3.3.12.zip",
+              "archiveFileName": "esp32s2-libs-3.3.12.zip",
+              "checksum": "SHA-256:2a0736a6c25227ed04fdd755241dfe6564da7ee275e791580b8cd3611d6f0444",
+              "size": 45952096
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s2-libs-3.3.12.zip",
+              "archiveFileName": "esp32s2-libs-3.3.12.zip",
+              "checksum": "SHA-256:2a0736a6c25227ed04fdd755241dfe6564da7ee275e791580b8cd3611d6f0444",
+              "size": 45952096
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s2-libs-3.3.12.zip",
+              "archiveFileName": "esp32s2-libs-3.3.12.zip",
+              "checksum": "SHA-256:2a0736a6c25227ed04fdd755241dfe6564da7ee275e791580b8cd3611d6f0444",
+              "size": 45952096
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s2-libs-3.3.12.zip",
+              "archiveFileName": "esp32s2-libs-3.3.12.zip",
+              "checksum": "SHA-256:2a0736a6c25227ed04fdd755241dfe6564da7ee275e791580b8cd3611d6f0444",
+              "size": 45952096
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s2-libs-3.3.12.zip",
+              "archiveFileName": "esp32s2-libs-3.3.12.zip",
+              "checksum": "SHA-256:2a0736a6c25227ed04fdd755241dfe6564da7ee275e791580b8cd3611d6f0444",
+              "size": 45952096
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s2-libs-3.3.12.zip",
+              "archiveFileName": "esp32s2-libs-3.3.12.zip",
+              "checksum": "SHA-256:2a0736a6c25227ed04fdd755241dfe6564da7ee275e791580b8cd3611d6f0444",
+              "size": 45952096
+            }
+          ]
+        },
+        {
+          "name": "esp32s2-libs",
           "version": "3.3.11",
           "systems": [
             {
@@ -36577,6 +38272,68 @@
               "archiveFileName": "esp32s2-libs-3.3.6.zip",
               "checksum": "SHA-256:20b19bb587fe4e6dd0925079d832e3e51d1203abfb8704751932ae87cc5f0a50",
               "size": "41466576"
+            }
+          ]
+        },
+        {
+          "name": "esp32s3-libs",
+          "version": "3.3.12",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s3-libs-3.3.12.zip",
+              "archiveFileName": "esp32s3-libs-3.3.12.zip",
+              "checksum": "SHA-256:08f4e7292fee97dc011dc64e3c670a9a4e83a6b52a604c4b9b18ab2885cdd092",
+              "size": 91711095
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s3-libs-3.3.12.zip",
+              "archiveFileName": "esp32s3-libs-3.3.12.zip",
+              "checksum": "SHA-256:08f4e7292fee97dc011dc64e3c670a9a4e83a6b52a604c4b9b18ab2885cdd092",
+              "size": 91711095
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s3-libs-3.3.12.zip",
+              "archiveFileName": "esp32s3-libs-3.3.12.zip",
+              "checksum": "SHA-256:08f4e7292fee97dc011dc64e3c670a9a4e83a6b52a604c4b9b18ab2885cdd092",
+              "size": 91711095
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s3-libs-3.3.12.zip",
+              "archiveFileName": "esp32s3-libs-3.3.12.zip",
+              "checksum": "SHA-256:08f4e7292fee97dc011dc64e3c670a9a4e83a6b52a604c4b9b18ab2885cdd092",
+              "size": 91711095
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s3-libs-3.3.12.zip",
+              "archiveFileName": "esp32s3-libs-3.3.12.zip",
+              "checksum": "SHA-256:08f4e7292fee97dc011dc64e3c670a9a4e83a6b52a604c4b9b18ab2885cdd092",
+              "size": 91711095
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s3-libs-3.3.12.zip",
+              "archiveFileName": "esp32s3-libs-3.3.12.zip",
+              "checksum": "SHA-256:08f4e7292fee97dc011dc64e3c670a9a4e83a6b52a604c4b9b18ab2885cdd092",
+              "size": 91711095
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s3-libs-3.3.12.zip",
+              "archiveFileName": "esp32s3-libs-3.3.12.zip",
+              "checksum": "SHA-256:08f4e7292fee97dc011dc64e3c670a9a4e83a6b52a604c4b9b18ab2885cdd092",
+              "size": 91711095
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32s3-libs-3.3.12.zip",
+              "archiveFileName": "esp32s3-libs-3.3.12.zip",
+              "checksum": "SHA-256:08f4e7292fee97dc011dc64e3c670a9a4e83a6b52a604c4b9b18ab2885cdd092",
+              "size": 91711095
             }
           ]
         },
@@ -41109,7 +42866,7 @@
               "size": 1802446
             },
             {
-              "host": "arm64-linux-gnueabihf",
+              "host": "arm64-linux-gnu",
               "url": "https://downloads.arduino.cc/tools/arduino101load_2.3.0_Linux_ARM64.tar.gz",
               "archiveFileName": "arduino101load_2.3.0_Linux_ARM64.tar.gz",
               "checksum": "SHA-256:26f85c5b1e7802fe470f3a18b1c901aaff2d06099fc8dd3f144305f62da6bbaa",
@@ -42217,6 +43974,62 @@
         "online": "https://github.com/SiliconLabsSoftware/arduino"
       },
       "platforms": [
+        {
+          "name": "Silicon Labs",
+          "architecture": "silabs",
+          "version": "5.0.0",
+          "category": "Silicon Labs",
+          "url": "https://github.com/SiliconLabsSoftware/arduino/releases/download/5.0.0/silabs_arduino_core-5.0.0.zst",
+          "archiveFileName": "silabs_arduino_core-5.0.0.zst",
+          "checksum": "SHA-256:df7cac7b2958939af45606dda80257cdac5af71b7e47903b8e8c9b5761444b22",
+          "size": 649429391,
+          "help": {
+            "online": "https://github.com/SiliconLabsSoftware/arduino"
+          },
+          "boards": [
+            {
+              "name": "Arduino Nano Matter"
+            },
+            {
+              "name": "SparkFun Thing Plus Matter"
+            },
+            {
+              "name": "xG24 Explorer Kit"
+            },
+            {
+              "name": "xG24 Dev Kit"
+            },
+            {
+              "name": "xG27 Dev Kit"
+            },
+            {
+              "name": "BGM220 Explorer Kit"
+            },
+            {
+              "name": "Ezurio Lyra 24P 20dBm Dev Kit"
+            },
+            {
+              "name": "Seeed Studio XIAO MG24 (Sense)"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "SiliconLabs",
+              "name": "gcc-arm-none-eabi",
+              "version": "12.2.rel1"
+            },
+            {
+              "packager": "SiliconLabs",
+              "name": "openocd",
+              "version": "0.12.0-arduino1-static"
+            },
+            {
+              "packager": "SiliconLabs",
+              "name": "simplicitycommander",
+              "version": "1.16.4"
+            }
+          ]
+        },
         {
           "name": "Silicon Labs",
           "architecture": "silabs",
